@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.2.2] - 2026-12-26
 
 ### Changed
 - **Dependencies**: `treaty>=1.0.0,<2` instead of `>=1.0.0rc12,<1.1`, so the package installs beside others on any treaty 1.x
